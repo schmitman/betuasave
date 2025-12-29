@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Culture-First ATS — Pitch</title>
+  <meta name="description" content="ATS/CRM multi-cliente que convierte cultural fit en evidencia por Cliente + Rol para acelerar decisiones y aumentar placements." />
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --card:#0f1626;
+      --card2:#0f1b2e;
+      --text:#e8edf6;
+      --muted:#a7b2c7;
+      --line:rgba(255,255,255,.10);
+      --accent:#7c5cff;
+      --accent2:#27d1b3;
+      --warn:#ffcc66;
+      --shadow: 0 18px 45px rgba(0,0,0,.45);
+      --radius:18px;
+      --radius2:22px;
+      --max:1120px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 20% 10%, rgba(124,92,255,.25), transparent 60%),
+        radial-gradient(900px 520px at 85% 25%, rgba(39,209,179,.18), transparent 62%),
+        radial-gradient(1200px 700px at 50% 110%, rgba(255,204,102,.10), transparent 60%),
+        var(--bg);
+      line-height:1.45;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max);margin:0 auto;padding:0 22px}
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:saturate(140%) blur(10px);
+      background: rgba(11,15,23,.55);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:14px;
+    }
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+    .logo{
+      width:34px;height:34px;border-radius:12px;
+      background:
+        radial-gradient(10px 10px at 30% 30%, rgba(255,255,255,.35), transparent 60%),
+        linear-gradient(135deg, rgba(124,92,255,1), rgba(39,209,179,1));
+      box-shadow: 0 10px 22px rgba(124,92,255,.22);
+      border:1px solid rgba(255,255,255,.15);
+    }
+    .nav-links{display:flex;gap:14px;flex-wrap:wrap}
+    .nav-links a{
+      font-size:14px;color:var(--muted);
+      padding:8px 10px;border-radius:12px;
+    }
+    .nav-links a:hover{background:rgba(255,255,255,.06);color:var(--text)}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      gap:10px;
+      padding:12px 14px;border-radius:14px;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(255,255,255,.06);
+      color:var(--text);
+      font-weight:600;
+      box-shadow: 0 12px 30px rgba(0,0,0,.22);
+      transition: transform .12s ease, background .12s ease, border-color .12s ease;
+      cursor:pointer;
+      user-select:none;
+      white-space:nowrap;
+    }
+    .btn:hover{transform:translateY(-1px);background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.22)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(124,92,255,1), rgba(39,209,179,1));
+      border-color: rgba(255,255,255,.22);
+      box-shadow: 0 16px 38px rgba(124,92,255,.20);
+    }
+    .btn.primary:hover{transform:translateY(-1px);filter:saturate(115%)}
+    .btn.ghost{background:transparent}
+    .pill{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:8px 10px;border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(255,255,255,.05);
+      color:var(--muted);
+      font-size:13px;
+      width:max-content;
+    }
+    .pill .dot{
+      width:8px;height:8px;border-radius:99px;background:var(--accent2);
+      box-shadow: 0 0 0 4px rgba(39,209,179,.12);
+    }
+
+    /* HERO */
+    header{padding:44px 0 18px}
+    .hero{
+      display:grid;grid-template-columns: 1.1fr .9fr;
+      gap:28px; align-items:stretch;
+    }
+    .hero h1{
+      margin:14px 0 12px;
+      font-size: clamp(30px, 4.1vw, 52px);
+      line-height:1.05;
+      letter-spacing:-.8px;
+    }
+    .sub{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size: clamp(16px, 1.4vw, 19px);
+      max-width: 58ch;
+    }
+    .cta-row{
+      display:flex; gap:12px; flex-wrap:wrap;
+      margin:16px 0 16px;
+    }
+    .micro{
+      margin-top:10px;
+      color:rgba(232,237,246,.85);
+      font-size:14px;
+      padding:10px 12px;
+      border-radius:14px;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.10);
+      width:max-content;
+    }
+    .micro code{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 13px;
+      color: rgba(232,237,246,.92);
+    }
+    .hero-card{
+      border-radius: var(--radius2);
+      border:1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(15,22,38,.85), rgba(15,27,46,.70));
+      box-shadow: var(--shadow);
+      padding:18px;
+      position:relative;
+      overflow:hidden;
+    }
+    .hero-card:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(600px 240px at 15% 0%, rgba(124,92,255,.30), transparent 60%),
+        radial-gradient(520px 260px at 95% 25%, rgba(39,209,179,.22), transparent 60%);
+      pointer-events:none;
+      opacity:.9;
+    }
+    .hero-card > *{position:relative}
+    .mini-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+      margin-top:12px;
+    }
+    .stat{
+      padding:12px;border-radius:16px;
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.05);
+    }
+    .stat .k{font-size:12px;color:var(--muted);margin-bottom:6px}
+    .stat .v{font-weight:700;font-size:14px}
+    .badge{
+      display:inline-flex;align-items:center;gap:8px;
+      font-size:12px;color:rgba(232,237,246,.92);
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.12);
+      padding:8px 10px;border-radius:999px;
+      margin-bottom:10px;
+    }
+    .badge .spark{
+      width:10px;height:10px;border-radius:3px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 4px rgba(124,92,255,.12);
+    }
+
+    /* Sections */
+    section{padding:26px 0}
+    .section-title{
+      display:flex;align-items:flex-end;justify-content:space-between;gap:18px;
+      margin-bottom:14px;
+    }
+    .section-title h2{
+      margin:0;
+      font-size: 22px;
+      letter-spacing:-.3px;
+    }
+    .section-title p{margin:0;color:var(--muted);font-size:14px;max-width:65ch}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .card{
+      border-radius: var(--radius);
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      padding:16px;
+    }
+    .card.alt{
+      background: linear-gradient(180deg, rgba(15,22,38,.70), rgba(15,27,46,.62));
+    }
+    .card h3{margin:0 0 8px;font-size:16px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .bullets{margin:12px 0 0;padding-left:18px;color:rgba(232,237,246,.92)}
+    .bullets li{margin:7px 0}
+    .quote{
+      border-left:3px solid rgba(124,92,255,.65);
+      padding:12px 14px;
+      border-radius: 12px;
+      background: rgba(124,92,255,.08);
+      color: rgba(232,237,246,.92);
+      margin-top:12px;
+    }
+    .quote small{display:block;color:var(--muted);margin-top:6px}
+
+    .chip-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .chip{
+      font-size:13px;color:rgba(232,237,246,.92);
+      padding:8px 10px;border-radius:999px;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.10);
+    }
+
+    .step{
+      position:relative;
+      padding:16px;
+      border-radius: var(--radius);
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      overflow:hidden;
+    }
+    .step .n{
+      display:inline-flex;align-items:center;justify-content:center;
+      width:30px;height:30px;border-radius:12px;
+      background: rgba(255,255,255,.07);
+      border:1px solid rgba(255,255,255,.14);
+      font-weight:800;
+      margin-bottom:10px;
+    }
+    .step h3{margin:0 0 6px}
+    .step ul{margin:10px 0 0;padding-left:18px;color:rgba(232,237,246,.92)}
+    .step li{margin:7px 0}
+
+    .metric{
+      padding:14px;border-radius:var(--radius);
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+    }
+    .metric .k{font-size:12px;color:var(--muted);margin-bottom:8px}
+    .metric .v{font-weight:800;font-size:14px}
+    .metric .hint{margin-top:8px;color:var(--muted);font-size:13px}
+
+    .divider{
+      height:1px;background:var(--line);
+      margin:16px 0 0;
+    }
+
+    /* Pilot */
+    .pilot{
+      border-radius: var(--radius2);
+      border:1px solid rgba(255,255,255,.14);
+      background: linear-gradient(135deg, rgba(124,92,255,.14), rgba(39,209,179,.10));
+      padding:18px;
+      box-shadow: var(--shadow);
+      display:flex;gap:16px;align-items:flex-start;justify-content:space-between;
+      flex-wrap:wrap;
+    }
+    .pilot h3{margin:0 0 8px;font-size:18px}
+    .pilot p{margin:0;color:rgba(232,237,246,.88);max-width:70ch}
+    .pilot .left{min-width:260px;flex:1}
+    .pilot .right{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+    /* Footer */
+    footer{padding:30px 0 42px}
+    .footer-card{
+      border-radius: var(--radius2);
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      padding:18px;
+    }
+    .nav-grid{
+      display:grid;grid-template-columns:repeat(3,1fr);
+      gap:10px;margin-top:14px;
+    }
+    .nav-grid a{
+      padding:10px 12px;border-radius:14px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.10);
+      color: rgba(232,237,246,.92);
+      font-weight:600;
+      font-size:14px;
+    }
+    .nav-grid a:hover{background:rgba(255,255,255,.07)}
+    .fine{
+      margin-top:14px;
+      color:var(--muted);
+      font-size:12px;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero{grid-template-columns:1fr; }
+      .grid-4{grid-template-columns:repeat(2,1fr)}
+      .grid-3{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .nav-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>Culture-First ATS</div>
+        </div>
+        <div class="nav-links">
+          <a href="#broken">Problema</a>
+          <a href="#how">Cómo funciona</a>
+          <a href="#usecases">Use cases</a>
+          <a href="#metrics">Métricas</a>
+          <a href="#pilot">Piloto</a>
+        </div>
+        <a class="btn primary" href="#pilot">Apply for pilot</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <div class="hero">
+        <div>
+          <div class="pill"><span class="dot"></span> ATS/CRM multi-cliente para agencias y freelancers</div>
+          <h1>Dejá de perder placements por “cultural fit” subjetivo.</h1>
+          <p class="sub">
+            Convertimos “fit cultural” en <strong>criterios observables + evidencia</strong> por <strong>Cliente + Rol</strong>,
+            para reducir Time-to-Hire, eliminar rechazos no accionables y mejorar tu tasa de cierre.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#pilot">Book a setup call</a>
+            <a class="btn" href="#pdf">See PDF sample</a>
+            <a class="btn ghost" href="#nav">Open product hub</a>
+          </div>
+
+          <div class="micro">
+            <code>Client + Role → Culture Profile → Evidence-based decisions</code>
+          </div>
+
+          <div class="chip-row">
+            <span class="chip">Hiring Managers: colaboradores ilimitados</span>
+            <span class="chip">Integraciones Day 1: Email + Calendar</span>
+            <span class="chip">Export PDF client-ready</span>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Resumen del producto">
+          <div class="badge"><span class="spark"></span> Wedge: agencias con múltiples clientes y roles repetidos</div>
+          <div class="card alt">
+            <h3>Unidad núcleo</h3>
+            <p><strong>Culture Profile = Cliente + Rol/Equipo</strong><br/>Modelo: Values → Behaviors → Evidence → Anti-patterns.</p>
+          </div>
+
+          <div class="mini-grid">
+            <div class="stat">
+              <div class="k">Qué elimina</div>
+              <div class="v">“No me cerró el fit” sin evidencia</div>
+            </div>
+            <div class="stat">
+              <div class="k">Qué mejora</div>
+              <div class="v">Velocidad + calidad + cierres</div>
+            </div>
+            <div class="stat">
+              <div class="k">Qué estandariza</div>
+              <div class="v">Scorecards + rubricas + kits</div>
+            </div>
+            <div class="stat">
+              <div class="k">Qué entrega</div>
+              <div class="v">PDF premium para cliente</div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+          <div style="margin-top:12px;color:var(--muted);font-size:13px">
+            Diseñado para procesos donde el rol se repite (ej. .NET) pero la cultura cambia por cliente.
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="broken">
+      <div class="container">
+        <div class="section-title">
+          <h2>What’s broken today</h2>
+          <p>El “cultural fit” se usa como comodín. El resultado: loops, veto subjetivo y pérdida de placements.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>Rechazos no accionables</h3>
+            <p>“No fit” sin criterios observables deja a recruiting sin feedback útil para iterar.</p>
+          </div>
+          <div class="card">
+            <h3>Iteraciones infinitas con HM</h3>
+            <p>Soft skills vagas (“manija”, “ownership”) y entrevistas sin rubrica = re-trabajo y demora.</p>
+          </div>
+          <div class="card">
+            <h3>Impacto directo en revenue</h3>
+            <p>Rechazos tardíos y desalineación cultural bajan la tasa de cierre y aumentan time-to-hire.</p>
+          </div>
+        </div>
+
+        <div class="quote">
+          “No me cerró el fit cultural.”
+          <small>Ejemplo típico de veto subjetivo que rompe el pipeline y no permite ajustar sourcing.</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="wedge">
+      <div class="container">
+        <div class="section-title">
+          <h2>The wedge</h2>
+          <p>Primero resolvemos el caso más doloroso: agencias y freelancers gestionando múltiples culturas en paralelo.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card alt">
+            <h3>Best fit</h3>
+            <ul class="bullets">
+              <li>Freelancers y agencias pequeñas (2–30 seats).</li>
+              <li>4–10 clientes activos con múltiples roles abiertos.</li>
+              <li>Roles repetidos (ej. .NET) con culturas distintas por cliente.</li>
+              <li>HMs que rechazan por “fit” sin criterios y hacen perder placements.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Not a fit yet</h3>
+            <ul class="bullets">
+              <li>Reemplazo enterprise completo del ATS desde el día 1.</li>
+              <li>Psicometría como herramienta principal de decisión.</li>
+              <li>Procesos donde nadie del cliente colabora en definición y evaluación.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <div class="section-title">
+          <h2>How it works</h2>
+          <p>Operacionalizamos cultura para que se vuelva accionable, repetible y defendible frente a sesgos.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="step">
+            <div class="n">1</div>
+            <h3>Definí cultura por Client + Role</h3>
+            <ul>
+              <li>Wizard guiado que convierte “soft” vagas en behaviors.</li>
+              <li>Outputs: Values, Behaviors, Evidence, Anti-patterns.</li>
+              <li>Profile versionado y reutilizable.</li>
+            </ul>
+          </div>
+
+          <div class="step">
+            <div class="n">2</div>
+            <h3>Entrevistá con evidencia</h3>
+            <ul>
+              <li>Scorecards cultural + técnico con rubricas.</li>
+              <li>Interview kits: preguntas conductuales + señales.</li>
+              <li>Consistencia entre entrevistadores.</li>
+            </ul>
+          </div>
+
+          <div class="step">
+            <div class="n">3</div>
+            <h3>Decidí más rápido</h3>
+            <ul>
+              <li>Decision gate: “no fit” requiere criterio + evidencia.</li>
+              <li>Feedback accionable para sourcing.</li>
+              <li>Menos iteraciones con HM, más cierres.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="what">
+      <div class="container">
+        <div class="section-title">
+          <h2>What you get</h2>
+          <p>Un sistema operativo para entrevistas y decisiones culturales sin depender de “vibes”.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card alt">
+            <h3>Core product</h3>
+            <ul class="bullets">
+              <li>Client + Role Culture Profiles (operativos y reusables).</li>
+              <li>Scorecards con rubricas (cultural + técnico).</li>
+              <li>Interview kits con preguntas y señales de evidencia.</li>
+              <li>Decision gate: evidencia obligatoria para “no fit”.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Delivery & adoption</h3>
+            <ul class="bullets">
+              <li>Export PDF client-ready para alinear y “pitch” premium.</li>
+              <li>Hiring Managers ilimitados como colaboradores (sin costo).</li>
+              <li>Integraciones Day 1: Email + Google Calendar.</li>
+              <li>Assisted onboarding para time-to-value rápido.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="usecases">
+      <div class="container">
+        <div class="section-title">
+          <h2>Use cases</h2>
+          <p>Dos situaciones donde se pierde tiempo y revenue, y donde el sistema genera impacto directo.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card alt">
+            <h3>Same role, different cultures</h3>
+            <p>
+              Tenés 6 clientes buscando .NET. El stack técnico se repite, pero el “fit” cambia por cultura.
+              Creás 6 Culture Profiles (Client + Role) y dejás de reinventar la rueda en cada búsqueda.
+            </p>
+          </div>
+          <div class="card">
+            <h3>No-fit veto stops killing the pipeline</h3>
+            <p>
+              Un HM quiere vetar por “no fit”. El decision gate obliga a mapear criterio + evidencia.
+              Recruiting recibe feedback accionable y baja el loop infinito de iteraciones.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="metrics">
+      <div class="container">
+        <div class="section-title">
+          <h2>Metrics we move</h2>
+          <p>Métricas diseñadas para agencias: velocidad + consistencia + cierres.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="metric">
+            <div class="k">Time-to-Hire / Time-to-Fill</div>
+            <div class="v">Menos fricción desde la definición</div>
+            <div class="hint">Se reduce al evitar redefinir “soft” en cada iteración.</div>
+          </div>
+          <div class="metric">
+            <div class="k">Non-actionable rejections</div>
+            <div class="v">Objetivo: tender a 0</div>
+            <div class="hint">“No fit” exige criterio + evidencia observable.</div>
+          </div>
+          <div class="metric">
+            <div class="k">HM iterations per role</div>
+            <div class="v">Menos loops, más decisiones</div>
+            <div class="hint">Wizard + kits reducen ambigüedad y sesgo.</div>
+          </div>
+          <div class="metric">
+            <div class="k">Placement success rate</div>
+            <div class="v">Más cierres sostenibles</div>
+            <div class="hint">Mejor shortlist + decisión defendible.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pdf">
+      <div class="container">
+        <div class="section-title">
+          <h2>Integrations (Day 1) + Exports</h2>
+          <p>Menos dependencia de migraciones. Más foco en decisión y evidencia.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>Email</h3>
+            <p>Convocatorias, trazabilidad y recordatorios de feedback.</p>
+          </div>
+          <div class="card">
+            <h3>Google Calendar</h3>
+            <p>Scheduling y visibilidad de etapas clave del proceso.</p>
+          </div>
+          <div class="card alt">
+            <h3>PDF export (client-ready)</h3>
+            <p>Culture Profile + Scorecards + Interview Kit en un paquete compartible.</p>
+          </div>
+        </div>
+
+        <div class="quote" style="border-left-color: rgba(39,209,179,.65); background: rgba(39,209,179,.08);">
+          Integraciones adicionales (Slack / ATS / CRM) se agregan como premium, cuando el core esté validado.
+        </div>
+      </div>
+    </section>
+
+    <section id="pilot">
+      <div class="container">
+        <div class="pilot">
+          <div class="left">
+            <h3>Early design partners</h3>
+            <p>
+              Buscamos agencias y freelancers para pilotos guiados. Incluye assisted onboarding, feedback loop y prioridad en el roadmap.
+              Enfocado en reducir iteraciones con HM y eliminar rechazos no accionables.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Assisted setup</span>
+              <span class="chip">Pilot slots limitados</span>
+              <span class="chip">Feedback → roadmap</span>
+            </div>
+          </div>
+          <div class="right">
+            <a class="btn primary" href="mailto:hello@yourdomain.com?subject=Pilot%20Application%20—%20Culture-First%20ATS&body=Hola!%20Quiero%20aplicar%20al%20piloto.%0A%0A-%20Tipo%20(Freelance/Agencia):%0A-%20Seats:%0A-%20Clientes%20activos:%0A-%20Roles%20activos:%0A-%20Dolor%20principal:%0A%0AGracias!">Apply for pilot</a>
+            <a class="btn" href="#nav">Open product hub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="nav">
+      <div class="container">
+        <div class="section-title">
+          <h2>Product hub</h2>
+          <p>Links de navegación (reemplazá los # por tus URLs de Notion cuando las tengas).</p>
+        </div>
+
+        <div class="grid-3">
+          <a class="card" href="#" title="Lean Canvas (Notion)">
+            <h3>Lean Canvas</h3>
+            <p>Modelo de negocio y supuestos priorizados.</p>
+          </a>
+          <a class="card" href="#" title="Pricing Page Copy (Notion)">
+            <h3>Pricing Page Copy</h3>
+            <p>Copy comercial y estructura de planes.</p>
+          </a>
+          <a class="card" href="#" title="Packaging & Pricing (Notion)">
+            <h3>Packaging & Pricing</h3>
+            <p>Definiciones, planes, setup y add-ons.</p>
+          </a>
+
+          <a class="card alt" href="#" title="Experiments DB (Notion)">
+            <h3>Experiments DB</h3>
+            <p>Hipótesis, diseño, resultados y decisiones.</p>
+          </a>
+          <a class="card alt" href="#" title="Discovery DB (Notion)">
+            <h3>Discovery DB</h3>
+            <p>Entrevistas, señales de pricing y objeciones.</p>
+          </a>
+          <a class="card alt" href="#" title="Roadmap MVP (Notion)">
+            <h3>Roadmap MVP</h3>
+            <p>Must / Should / Later y dependencias.</p>
+          </a>
+        </div>
+
+        <div class="divider"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-card">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+          <div>
+            <h2 style="margin:0 0 8px;font-size:22px;">Listo para sacar el “culture fit” del terreno de las excusas.</h2>
+            <p style="margin:0;color:var(--muted);max-width:78ch;">
+              Si tu agencia trabaja con múltiples clientes y pierde tiempo por vetos subjetivos, este sistema te da un lenguaje común,
+              evidencia y un deliverable premium para alinear decisiones.
+            </p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            <a class="btn primary" href="#pilot">Book a setup call</a>
+            <a class="btn" href="mailto:hello@yourdomain.com?subject=Demo%20request%20—%20Culture-First%20ATS">Request demo</a>
+          </div>
+        </div>
+
+        <div class="nav-grid" style="margin-top:16px;">
+          <a href="#broken">Problema</a>
+          <a href="#how">Cómo funciona</a>
+          <a href="#usecases">Use cases</a>
+          <a href="#metrics">Métricas</a>
+          <a href="#pdf">Integraciones</a>
+          <a href="#pilot">Piloto</a>
+        </div>
+
+        <div class="fine">
+          Nota: este es un mock de landing para pitch. Reemplazá “hello@yourdomain.com” y los links del Product Hub por tus URLs reales.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll for internal anchors (keeps it light and Notion-embed friendly)
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const id = a.getAttribute('href');
+        if(!id || id === "#") return;
+        const el = document.querySelector(id);
+        if(!el) return;
+        e.preventDefault();
+        el.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
